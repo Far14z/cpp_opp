@@ -12,6 +12,7 @@ include_directories(${PROJECT_SOURCE_DIR}/include)
 # Source files
 set(SOURCES
         main.cpp
-        src/Resource.cpp)
+        src/Resource.cpp
+        src/Executable.cpp)
 
 add_executable(cpp_open_review ${SOURCES})
